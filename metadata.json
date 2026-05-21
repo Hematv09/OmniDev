@@ -1,0 +1,6 @@
+{
+  "name": "OmniDev",
+  "description": "Production-grade AI developer tooling platform. Features real-time LSP diagnostics, AI-powered refactoring, VS Code extension integration, GitHub repo analyzer, and developer analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
