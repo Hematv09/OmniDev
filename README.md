@@ -120,3 +120,8 @@ jobs:
     - name: Run Typings Linter
       run: npm run lint
 ```
+
+
+
+<img width="1903" height="804" alt="{84E8F03D-26FE-440C-8AB6-E9BA24533CA8}" src="https://github.com/user-attachments/assets/58904c8c-0437-478d-a6ab-de8331c7082a" />  OUTPUT
+
